@@ -1,7 +1,5 @@
 <a href="https://cv.kittipat.app"><img src="https://cv.kittipat.app/og.png" alt="Kittipat Dechkul, Senior Penetration Tester and Red Teamer" width="100%"></a>
 
-# Kittipat Dechkul
-
 Senior Penetration Tester at [Reconix](https://reconix.co) in Bangkok. I lead Red Team and adversarial simulation engagements and test web, mobile, API, network, cloud, and AI/LLM applications. Outside client work I play CTFs as **Atreus**, captain the CTF team **RedCheep**, and build native tools for macOS and Windows.
 
 **[cv.kittipat.app](https://cv.kittipat.app)** · [One-page CV (PDF)](https://cv.kittipat.app/kittipat-dechkul-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/kittipat-dechkul-462865172/)
